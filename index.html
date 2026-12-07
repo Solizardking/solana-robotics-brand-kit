@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Robotics — Brand Kit v1.0.0</title>
+<meta name="description" content="The Solana Robotics brand identity kit: the Claw Ring symbol, wordmark, lockups, palette, typography, icons, social assets and usage guidelines.">
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon/favicon.svg">
+<style>
+@font-face { font-family: "Space Grotesk"; src: url("assets/fonts/SpaceGrotesk-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Space Grotesk"; src: url("assets/fonts/SpaceGrotesk-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("assets/fonts/Inter-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("assets/fonts/Inter-SemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("assets/fonts/IBMPlexMono-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("assets/fonts/IBMPlexMono-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+
+:root {
+  --violet: #9945FF;
+  --green: #14F195;
+  --carbon: #090909;
+  --graphite: #12151B;
+  --titanium: #DBDBDB;
+  --lab: #F5F7FA;
+  --bg: var(--carbon);
+  --surface: var(--graphite);
+  --text: var(--lab);
+  --muted: var(--titanium);
+  --border: #232833;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: var(--lab);
+    --surface: #FFFFFF;
+    --text: var(--carbon);
+    --muted: #3C4453;
+    --border: #D8DCE4;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: "Inter", system-ui, sans-serif; line-height: 1.55;
+}
+h1, h2, h3, .display { font-family: "Space Grotesk", sans-serif; }
+.mono { font-family: "IBM Plex Mono", monospace; }
+a { color: var(--violet); }
+nav {
+  position: sticky; top: 0; z-index: 10; display: flex; gap: 1.1rem;
+  align-items: center; padding: .65rem 1.2rem; overflow-x: auto;
+  background: var(--bg); border-bottom: 1px solid var(--border);
+  font-family: "Space Grotesk", sans-serif; font-size: .92rem; white-space: nowrap;
+}
+nav .brand { font-weight: 700; letter-spacing: .04em; margin-right: .6rem; }
+nav a { color: var(--text); text-decoration: none; opacity: .75; }
+nav a:hover { opacity: 1; color: var(--green); }
+main { max-width: 1120px; margin: 0 auto; padding: 0 1.2rem 4rem; }
+section { padding: 3.2rem 0 1rem; }
+section > h2 { font-size: 1.7rem; margin: 0 0 .4rem; }
+section > p.lede { color: var(--muted); max-width: 68ch; margin-top: 0; }
+.hero {
+  text-align: center; padding: 4.5rem 1rem 3rem;
+  background:
+    linear-gradient(rgba(20,241,149,.05), transparent 55%),
+    repeating-linear-gradient(0deg, transparent, transparent 79px, rgba(219,219,219,.05) 80px),
+    repeating-linear-gradient(90deg, transparent, transparent 79px, rgba(219,219,219,.05) 80px),
+    var(--carbon);
+  color: var(--lab); border-radius: 0 0 18px 18px;
+}
+.hero img { max-width: 520px; width: 82%; height: auto; }
+.hero .tagline { font-family: "Space Grotesk", sans-serif; letter-spacing: .14em; font-size: .95rem; color: var(--titanium); margin-top: 1.4rem; }
+.hero .direction { max-width: 62ch; margin: 1.2rem auto 0; font-size: 1.08rem; }
+.hero .direction strong { color: var(--green); font-weight: 600; }
+.hero .version { font-family: "IBM Plex Mono", monospace; font-size: .8rem; color: var(--titanium); margin-top: 1.6rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1rem; }
+.card {
+  border: 1px solid var(--border); border-radius: 12px; overflow: hidden;
+  background: var(--surface);
+}
+.card .stage { display: flex; align-items: center; justify-content: center; padding: 1.4rem; min-height: 150px; }
+.card .stage img { max-width: 150px; max-height: 150px; width: auto; height: auto; }
+.card .stage.wide img { max-width: 100%; max-height: 190px; }
+.card figcaption { padding: .6rem .9rem; font-size: .85rem; border-top: 1px solid var(--border); }
+.card figcaption .mono { color: var(--muted); font-size: .76rem; display: block; }
+.on-carbon { background: var(--carbon); }
+.on-lab { background: var(--lab); }
+.on-green { background: var(--green); }
+.wide-card { grid-column: 1 / -1; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1rem; }
+.swatch { border: 1px solid var(--border); border-radius: 12px; overflow: hidden; cursor: pointer; background: var(--surface); text-align: left; font: inherit; color: inherit; padding: 0; }
+.swatch .chip { height: 92px; }
+.swatch .meta { padding: .7rem .95rem; }
+.swatch .meta b { font-family: "Space Grotesk", sans-serif; display: block; }
+.swatch .meta span { font-family: "IBM Plex Mono", monospace; font-size: .78rem; color: var(--muted); display: block; }
+.specimen { border: 1px solid var(--border); border-radius: 12px; padding: 1.2rem 1.4rem; background: var(--surface); margin-bottom: 1rem; }
+.specimen .aa { font-size: 3.4rem; line-height: 1; }
+.specimen p { margin: .4rem 0; }
+.dodont { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
+.dodont .card { padding: 1rem 1.3rem; }
+.dodont h3 { margin-top: 0; }
+.dodont ul { margin: 0; padding-left: 1.15rem; }
+table.files { width: 100%; border-collapse: collapse; font-size: .9rem; }
+table.files td, table.files th { border-bottom: 1px solid var(--border); padding: .45rem .6rem; text-align: left; vertical-align: top; }
+code, .filetree { font-family: "IBM Plex Mono", monospace; font-size: .82rem; }
+.filetree { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.3rem; overflow-x: auto; white-space: pre; }
+#toast {
+  position: fixed; left: 50%; bottom: 1.4rem; transform: translateX(-50%) translateY(20px);
+  background: var(--green); color: var(--carbon); font-family: "IBM Plex Mono", monospace;
+  font-size: .85rem; padding: .55rem 1.1rem; border-radius: 999px; opacity: 0;
+  pointer-events: none; transition: opacity .25s, transform .25s;
+}
+#toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+.note { border-left: 3px solid var(--violet); padding: .4rem 0 .4rem 1rem; color: var(--muted); }
+footer { border-top: 1px solid var(--border); padding: 1.6rem 1.2rem; text-align: center; color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+<nav>
+  <span class="brand">SOLANA ROBOTICS</span>
+  <a href="#symbol">Symbol</a><a href="#wordmark">Wordmark</a><a href="#lockups">Lockups</a>
+  <a href="#color">Color</a><a href="#typography">Typography</a><a href="#icons">Icons</a>
+  <a href="#social">Social</a><a href="#backgrounds">Backgrounds</a><a href="#character">Character</a>
+  <a href="#usage">Usage</a><a href="#files">Files</a>
+</nav>
+<main>
+  <header class="hero">
+    <img src="assets/logos/png/lockup-stacked-dark-bg-1024.png" alt="Solana Robotics stacked lockup on Carbon Black">
+    <p class="tagline">OPEN ROBOTICS · AUTONOMOUS INTELLIGENCE · VERIFIABLE INFRASTRUCTURE</p>
+    <p class="direction">Design direction: <strong>build interfaces that feel like an advanced robotics research laboratory, not a conventional cryptocurrency dashboard.</strong></p>
+    <p class="version">BRAND KIT v1.0.0 · 2026-12-06 · SOLANA ROBOTICS</p>
+  </header>
+
+  <section id="symbol">
+    <h2>The Symbol — Claw Ring</h2>
+    <p class="lede">The Claw Ring is the robotic lobster claw mark: an open arc ring in the Solana gradient family, its 68° opening at the lower right. The lower gap end carries the claw tooth — the lobster claw bite — pointing inward; the upper gap end ends in a round sensor terminal; a Signal Green core node sits at the center. Drawn parametrically on a 200-unit grid (radius 62, stroke 25).</p>
+    <div class="grid">
+      <figure class="card"><div class="stage on-carbon"><img src="assets/logos/svg/symbol-full-color.svg" alt="Claw Ring full color"></div><figcaption>Full color — primary<b class="mono">symbol-full-color.svg</b></figcaption></figure>
+      <figure class="card"><div class="stage on-lab"><img src="assets/logos/svg/symbol-light-bg.svg" alt="Claw Ring for light backgrounds"></div><figcaption>Light background (all Carbon)<b class="mono">symbol-light-bg.svg</b></figcaption></figure>
+      <figure class="card"><div class="stage on-carbon"><img src="assets/logos/svg/symbol-dark-bg.svg" alt="Claw Ring for dark backgrounds"></div><figcaption>Dark background (white ring, green core)<b class="mono">symbol-dark-bg.svg</b></figcaption></figure>
+      <figure class="card"><div class="stage on-lab"><img src="assets/logos/svg/symbol-black.svg" alt="Claw Ring black"></div><figcaption>Black — single-color print<b class="mono">symbol-black.svg</b></figcaption></figure>
+      <figure class="card"><div class="stage on-carbon"><img src="assets/logos/svg/symbol-white.svg" alt="Claw Ring white"></div><figcaption>White — single-color reversed<b class="mono">symbol-white.svg</b></figcaption></figure>
+      <figure class="card"><div class="stage on-carbon"><img src="assets/logos/svg/symbol-monochrome-accent.svg" alt="Claw Ring monochrome accent"></div><figcaption>Monochrome accent (all Signal Green)<b class="mono">symbol-monochrome-accent.svg</b></figcaption></figure>
+      <figure class="card"><div class="stage"><img src="assets/logos/svg/symbol-reversed.svg" alt="Claw Ring reversed"></div><figcaption>Reversed — on Carbon Black<b class="mono">symbol-reversed.svg</b></figcaption></figure>
+      <figure class="card"><div class="stage"><img src="assets/logos/svg/symbol-reversed-rounded.svg" alt="Claw Ring reversed rounded"></div><figcaption>Reversed, rounded<b class="mono">symbol-reversed-rounded.svg</b></figcaption></figure>
+      <figure class="card"><div class="stage"><img src="assets/logos/svg/symbol-on-accent.svg" alt="Claw Ring on accent"></div><figcaption>On accent — Carbon mark on Signal Green<b class="mono">symbol-on-accent.svg</b></figcaption></figure>
+    </div>
+  </section>
+
+  <section id="wordmark">
+    <h2>Wordmark</h2>
+    <p class="lede">SOLANA ROBOTICS set in Space Grotesk Bold, +30 units tracking, shipped as pure vector outlines. Signature detail: the O in SOLANA carries a gap cut at its lower right — a direct echo of the Claw Ring's opening, cut into the real glyph contours.</p>
+    <div class="grid">
+      <figure class="card wide-card"><div class="stage wide on-lab"><img src="assets/logos/png/wordmark-ink-2048.png" alt="Wordmark in Carbon Black"></div><figcaption>Ink (Carbon Black)<b class="mono">wordmark-ink.svg</b></figcaption></figure>
+      <figure class="card wide-card"><div class="stage wide on-carbon"><img src="assets/logos/png/wordmark-white-2048.png" alt="Wordmark in white"></div><figcaption>White<b class="mono">wordmark-white.svg</b></figcaption></figure>
+      <figure class="card wide-card"><div class="stage wide on-carbon"><img src="assets/logos/png/wordmark-accent-2048.png" alt="Wordmark in Signal Green"></div><figcaption>Accent (Signal Green)<b class="mono">wordmark-accent.svg</b></figcaption></figure>
+    </div>
+  </section>
+
+  <section id="lockups">
+    <h2>Lockups</h2>
+    <p class="lede">Horizontal: symbol 220 tall, wordmark cap-height ≈ 82% of the symbol, 48-unit gap. Stacked: symbol 260 tall over a 676-wide wordmark, 44-unit gap. Tagline variants set the tagline as outlines below the wordmark.</p>
+    <div class="grid">
+      <figure class="card wide-card"><div class="stage wide on-lab"><img src="assets/logos/png/lockup-horizontal-color-2048.png" alt="Horizontal lockup, color"></div><figcaption>Horizontal — color<b class="mono">lockup-horizontal-color.svg</b></figcaption></figure>
+      <figure class="card wide-card"><div class="stage wide"><img src="assets/logos/png/lockup-horizontal-dark-bg-2048.png" alt="Horizontal lockup on dark"></div><figcaption>Horizontal — dark background<b class="mono">lockup-horizontal-dark-bg.svg</b></figcaption></figure>
+      <figure class="card wide-card"><div class="stage wide on-lab"><img src="assets/logos/png/lockup-horizontal-tagline-2048.png" alt="Horizontal lockup with tagline"></div><figcaption>Horizontal — with tagline<b class="mono">lockup-horizontal-tagline.svg</b></figcaption></figure>
+      <figure class="card"><div class="stage wide on-lab"><img src="assets/logos/png/lockup-stacked-color-1024.png" alt="Stacked lockup, color"></div><figcaption>Stacked — color<b class="mono">lockup-stacked-color.svg</b></figcaption></figure>
+      <figure class="card"><div class="stage wide"><img src="assets/logos/png/lockup-stacked-dark-bg-1024.png" alt="Stacked lockup on dark"></div><figcaption>Stacked — dark background<b class="mono">lockup-stacked-dark-bg.svg</b></figcaption></figure>
+      <figure class="card"><div class="stage wide on-lab"><img src="assets/logos/png/lockup-stacked-tagline-1024.png" alt="Stacked lockup with tagline"></div><figcaption>Stacked — with tagline<b class="mono">lockup-stacked-tagline.svg</b></figcaption></figure>
+    </div>
+  </section>
+
+  <section id="color">
+    <h2>Color Palette</h2>
+    <p class="lede">Click any swatch to copy its hex value. Solana Violet and Signal Green carry the Solana gradient lineage; Carbon Black, Industrial Graphite, Titanium Silver and Laboratory White are the laboratory neutrals.</p>
+    <div class="swatches">
+      <button class="swatch" data-hex="#9945FF"><div class="chip" style="background:#9945FF"></div><div class="meta"><b>Solana Violet</b><span>#9945FF · RGB 153 69 255 · CMYK 40 73 0 0</span><span>Primary — ring, brand moments</span></div></button>
+      <button class="swatch" data-hex="#14F195"><div class="chip" style="background:#14F195"></div><div class="meta"><b>Signal Green</b><span>#14F195 · RGB 20 241 149 · CMYK 92 0 38 5</span><span>Accent — core node, signals, live states</span></div></button>
+      <button class="swatch" data-hex="#090909"><div class="chip" style="background:#090909"></div><div class="meta"><b>Carbon Black</b><span>#090909 · RGB 9 9 9 · CMYK 0 0 0 96</span><span>Dark anchor — backgrounds, ink</span></div></button>
+      <button class="swatch" data-hex="#12151B"><div class="chip" style="background:#12151B"></div><div class="meta"><b>Industrial Graphite</b><span>#12151B · RGB 18 21 27 · CMYK 33 22 0 89</span><span>Mid-dark — panels, grids, dividers</span></div></button>
+      <button class="swatch" data-hex="#DBDBDB"><div class="chip" style="background:#DBDBDB"></div><div class="meta"><b>Titanium Silver</b><span>#DBDBDB · RGB 219 219 219 · CMYK 0 0 0 14</span><span>Muted — secondary text on dark</span></div></button>
+      <button class="swatch" data-hex="#F5F7FA"><div class="chip" style="background:#F5F7FA"></div><div class="meta"><b>Laboratory White</b><span>#F5F7FA · RGB 245 247 250 · CMYK 2 1 0 2</span><span>Light — light surfaces, reversed type</span></div></button>
+    </div>
+    <p class="note">Contrast (WCAG): Laboratory White on Carbon Black 18.55:1 · Signal Green on Carbon Black 13.32:1 · Carbon Black on Signal Green 13.32:1 · Carbon Black on Laboratory White 18.55:1. Solana Violet measures 4.41:1 on Carbon and 4.21:1 on Laboratory White — approved for large graphical marks (≥ 3:1 non-text), never for body text. Signal Green on Laboratory White is 1.39:1 — do not use green marks or text on light surfaces; use the light-background symbol variant instead.</p>
+  </section>
+
+  <section id="typography">
+    <h2>Typography</h2>
+    <p class="lede">Space Grotesk for display and the wordmark, Inter for interface and body, IBM Plex Mono for telemetry, data and code accents. All three are SIL Open Font License 1.1; TTF and WOFF2 files with license texts live in <span class="mono">assets/fonts/</span>.</p>
+    <div class="specimen"><p class="mono" style="color:var(--muted)">DISPLAY — SPACE GROTESK BOLD / MEDIUM</p><p class="aa display" style="font-weight:700">Aa Gg Rr 09</p><p class="display" style="font-weight:700; font-size:1.3rem">Autonomous machines, verifiable by design.</p><p class="display" style="font-weight:500">Space Grotesk Medium — headlines, labels, the wordmark's companion voice.</p></div>
+    <div class="specimen"><p class="mono" style="color:var(--muted)">BODY — INTER REGULAR / SEMIBOLD</p><p class="aa">Aa Gg Rr 09</p><p>Inter Regular — documentation, interface copy, long-form reading. <b>Inter SemiBold</b> — emphasis, table headers, controls.</p></div>
+    <div class="specimen"><p class="mono" style="color:var(--muted)">TELEMETRY — IBM PLEX MONO REGULAR / MEDIUM</p><p class="aa mono">Aa 09 //·</p><p class="mono">SYS.CHECK // MOTOR.04 · TORQUE 12.4 N·m · STATE: NOMINAL · UPLINK 42 MS</p><p class="mono" style="font-weight:500">Plex Mono Medium — status lines, readouts, code.</p></div>
+  </section>
+
+  <section id="icons">
+    <h2>Icons &amp; App Marks</h2>
+    <p class="lede">The favicon family uses a heavier-stroke Claw Ring (+40%) so the mark survives at 16 px. Platform sets cover web, PWA, iOS, Android adaptive icons and desktop.</p>
+    <div class="grid">
+      <figure class="card"><div class="stage on-carbon"><img src="assets/icons/favicon/favicon-48x48.png" alt="Favicon 48" style="max-width:48px"><img src="assets/icons/favicon/favicon-32x32.png" alt="Favicon 32" style="max-width:32px"><img src="assets/icons/favicon/favicon-16x16.png" alt="Favicon 16" style="max-width:16px"></div><figcaption>Favicon 48 / 32 / 16 px<b class="mono">assets/icons/favicon/</b></figcaption></figure>
+      <figure class="card"><div class="stage"><img src="assets/icons/favicon/apple-touch-icon.png" alt="Apple touch icon"></div><figcaption>Apple touch icon 180<b class="mono">apple-touch-icon.png</b></figcaption></figure>
+      <figure class="card"><div class="stage"><img src="assets/icons/pwa/standard-512.png" alt="PWA standard icon"></div><figcaption>PWA standard 512<b class="mono">assets/icons/pwa/standard-512.png</b></figcaption></figure>
+      <figure class="card"><div class="stage"><img src="assets/icons/pwa/maskable-512.png" alt="PWA maskable icon"></div><figcaption>PWA maskable 512 (60% safe zone)<b class="mono">assets/icons/pwa/maskable-512.png</b></figcaption></figure>
+      <figure class="card"><div class="stage on-carbon"><img src="assets/icons/android/drawable-xxxhdpi/ic_launcher_foreground.png" alt="Android adaptive foreground"></div><figcaption>Android adaptive foreground<b class="mono">assets/icons/android/</b></figcaption></figure>
+      <figure class="card"><div class="stage"><img src="assets/icons/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png" alt="iOS app icon"></div><figcaption>iOS AppIcon 1024<b class="mono">assets/icons/ios/</b></figcaption></figure>
+    </div>
+    <p class="note">Desktop: Windows multi-size .ico and a Linux PNG set ship in <span class="mono">assets/icons/desktop/</span>, plus a macOS .iconset folder — convert it to .icns with <span class="mono">iconutil</span> on macOS (see README).</p>
+  </section>
+
+  <section id="social">
+    <h2>Social &amp; Marketing</h2>
+    <div class="grid">
+      <figure class="card"><div class="stage"><img src="assets/social/avatar-square-800.png" alt="Square avatar"></div><figcaption>Avatar 800 × 800<b class="mono">assets/social/avatar-square-800.png</b></figcaption></figure>
+      <figure class="card wide-card"><div class="stage wide"><img src="assets/social/og-preview-1200x630.png" alt="Open Graph preview"></div><figcaption>OG preview 1200 × 630<b class="mono">assets/social/og-preview-1200x630.png</b></figcaption></figure>
+      <figure class="card wide-card"><div class="stage wide"><img src="assets/social/linkedin-cover-1128x191.png" alt="LinkedIn cover"></div><figcaption>LinkedIn cover 1128 × 191<b class="mono">assets/social/linkedin-cover-1128x191.png</b></figcaption></figure>
+      <figure class="card wide-card"><div class="stage wide"><img src="assets/social/business-card-front-1050x600.png" alt="Business card front"></div><figcaption>Business card front 1050 × 600<b class="mono">assets/social/business-card-front.svg</b></figcaption></figure>
+    </div>
+  </section>
+
+  <section id="backgrounds">
+    <h2>Backgrounds &amp; Patterns</h2>
+    <p class="lede">Flat Carbon Black and Laboratory White grounds, a presentation background with graphite grid and a ghost Claw Ring bleeding off the corner, and a repeating pattern drawn from the ring geometry itself.</p>
+    <div class="grid">
+      <figure class="card wide-card"><div class="stage wide"><img src="assets/backgrounds/presentation-background.png" alt="Presentation background"></div><figcaption>Presentation background 1920 × 1080<b class="mono">assets/backgrounds/presentation-background.png</b></figcaption></figure>
+      <figure class="card wide-card"><div class="stage wide"><img src="assets/backgrounds/hero-background.png" alt="Hero background"></div><figcaption>Hero background 1920 × 1080<b class="mono">assets/backgrounds/hero-background.png</b></figcaption></figure>
+      <figure class="card"><div class="stage wide"><img src="assets/brand-patterns/pattern-sheet-opaque.png" alt="Pattern sheet on Carbon Black"></div><figcaption>Pattern sheet — opaque<b class="mono">assets/brand-patterns/pattern-sheet-opaque.png</b></figcaption></figure>
+      <figure class="card"><div class="stage wide on-lab"><img src="assets/brand-patterns/pattern-tile.svg" alt="Pattern tile"></div><figcaption>Pattern tile 160 × 160<b class="mono">assets/brand-patterns/pattern-tile.svg</b></figcaption></figure>
+    </div>
+  </section>
+
+  <section id="character">
+    <h2>Character — CLAWD ASIMOV</h2>
+    <p class="lede">The ecosystem mascot is <b>CLAWD ASIMOV</b>, a robotic lobster: an industrial machine character built around the same claw language as the Claw Ring symbol.</p>
+    <div class="dodont">
+      <div class="card"><h3>Identity</h3><ul>
+        <li>A robotic lobster — mechanical claws, articulated antennae, a segmented industrial shell.</li>
+        <li>Personality: precise, curious, laboratory-grade. A research instrument with claws, not a cartoon pet.</li>
+        <li>The symbol's claw tooth is the character's bite in miniature; character and mark always agree.</li>
+      </ul></div>
+      <div class="card"><h3>Construction &amp; materials</h3><ul>
+        <li>Shell: Carbon Black and Industrial Graphite panels with Titanium Silver joints.</li>
+        <li>Accents: Solana Violet plating, Signal Green sensor eyes and status lights.</li>
+        <li>Antennae end in sensor terminals echoing the ring's upper gap terminal dot.</li>
+        <li>Surfaces read as machined metal, matte polymer and exposed fasteners — hardware, not chrome fantasy.</li>
+      </ul></div>
+      <div class="card"><h3>Usage — do</h3><ul>
+        <li>Use CLAWD ASIMOV for education, onboarding, event and community surfaces.</li>
+        <li>Keep the character clearly a character: illustration and mascot contexts only.</li>
+        <li>Pair with the Claw Ring symbol; never replace the symbol with the character in product UI.</li>
+      </ul></div>
+      <div class="card"><h3>Usage — don't</h3><ul>
+        <li>Don't present the character as a photograph or render of a real, shipping robot.</li>
+        <li>Don't use the character to imply a hardware capability that has not been demonstrated.</li>
+        <li>Don't restyle the character off-palette or merge it into the logo lockups.</li>
+      </ul></div>
+    </div>
+    <p class="note">Honesty note: CLAWD ASIMOV is a concept character, not a verified hardware design. Existing mascot artwork is maintained as an external asset alongside the Solana Robotics product surfaces (the CLAWD ASV-1 demos) and is not embedded in this kit; this section is the identity specification for that artwork.</p>
+  </section>
+
+  <section id="usage">
+    <h2>Usage Rules</h2>
+    <div class="dodont">
+      <div class="card"><h3>Do</h3><ul>
+        <li>Use the reversed or dark-background variants on Carbon Black; the light-background variant on Laboratory White.</li>
+        <li>Keep clear space of one core-node diameter (28 units) around the symbol; minimum symbol size 24 px digital / 8 mm print.</li>
+        <li>Let Signal Green mean “live, verified, go” — and nothing else.</li>
+      </ul></div>
+      <div class="card"><h3>Don't</h3><ul>
+        <li>Don't rotate, stretch, recolor or add effects to the mark; don't redraw the claw tooth or close the ring's gap.</li>
+        <li>Don't place the full-color symbol on busy photography or on Signal Green (use symbol-on-accent).</li>
+        <li>Don't set the wordmark in another typeface or re-space it; the gap-cut O is part of the mark.</li>
+      </ul></div>
+    </div>
+    <h3 style="margin-top:2rem">State distinctions the brand must keep honest</h3>
+    <p class="lede">Solana Robotics interfaces and marketing preserve three distinctions at all times — the visual language exists to make them legible, never to blur them:</p>
+    <div class="dodont">
+      <div class="card"><h3>Simulated vs live hardware</h3><p>Simulation, rehearsal and dry-run states are labelled as such, in Titanium Silver / neutral treatments. Signal Green “live” styling is reserved for real hardware telemetry.</p></div>
+      <div class="card"><h3>Verified vs unverified data</h3><p>Only data with an on-chain or cryptographic proof behind it may be presented as verified. Unverified figures are shown as estimates, without the accent treatment.</p></div>
+      <div class="card"><h3>Autonomous vs human-authorized</h3><p>Actions an agent took on its own policy and actions a human explicitly authorized are distinguished in copy and in UI state — never merged into one “the system did it”.</p></div>
+    </div>
+  </section>
+
+  <section id="files">
+    <h2>Files &amp; Regeneration</h2>
+    <p class="lede">Every asset in this kit is generated from parametric geometry and font outlines by the scripts in <span class="mono">scripts/</span> — no hand-placed artwork. Re-run them in order to rebuild the whole kit.</p>
+    <div class="filetree">Solana-Robotics-Brand-Kit/
+├── index.html · README.md · BRAND-GUIDELINES.md · LICENSES.md · CHANGELOG.md
+├── assets/
+│   ├── logos/        svg/ (27 masters) · png/ (92 exports) · pdf/ (27)
+│   ├── icons/        favicon/ · web/ · pwa/ · ios/ · android/ · desktop/
+│   ├── social/       avatars, covers, OG, email &amp; document logos, business card
+│   ├── backgrounds/  flat grounds, presentation, hero, social square
+│   ├── brand-patterns/  tile + sheets from the ring geometry
+│   └── fonts/        Space Grotesk · Inter · IBM Plex Mono (TTF + WOFF2 + OFL)
+├── previews/         contact-sheet.png · contact-sheet-dark.png
+└── scripts/          generate_masters → generate_wordmark → generate_lockups
+                      → export_raster → generate_favicons → generate_pwa_icons
+                      → generate_social_assets → generate_patterns → validate_assets</div>
+    <table class="files">
+      <tr><th>Need</th><th>Use</th></tr>
+      <tr><td>Web logo (light UI)</td><td class="mono">assets/logos/svg/lockup-horizontal-color.svg</td></tr>
+      <tr><td>Web logo (dark UI)</td><td class="mono">assets/logos/svg/lockup-horizontal-dark-bg.svg</td></tr>
+      <tr><td>Favicon</td><td class="mono">assets/icons/favicon/favicon.svg + favicon.ico</td></tr>
+      <tr><td>App icon</td><td class="mono">assets/icons/ios/ · assets/icons/android/ · assets/icons/pwa/</td></tr>
+      <tr><td>Social avatar</td><td class="mono">assets/social/avatar-square-800.png</td></tr>
+      <tr><td>Print / PDF</td><td class="mono">assets/logos/pdf/*.pdf</td></tr>
+    </table>
+    <p class="note">Full written specification: <b>BRAND-GUIDELINES.md</b>. Integration snippets (favicon HTML, PWA manifest, platform notes): <b>README.md</b>. Font and artwork licensing: <b>LICENSES.md</b>.</p>
+  </section>
+</main>
+<footer>Solana Robotics — Brand Kit v1.0.0 · The combined logo is an internal concept, not an authorized production trademark · See BRAND-GUIDELINES.md, Known Limitations.</footer>
+<div id="toast" role="status"></div>
+<script>
+document.querySelectorAll(".swatch").forEach(function (el) {
+  el.addEventListener("click", function () {
+    var hex = el.getAttribute("data-hex");
+    function done() {
+      var t = document.getElementById("toast");
+      t.textContent = "Copied " + hex;
+      t.classList.add("show");
+      setTimeout(function () { t.classList.remove("show"); }, 1600);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(hex).then(done, done);
+    } else { done(); }
+  });
+});
+</script>
+</body>
+</html>
